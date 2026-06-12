@@ -1,0 +1,24 @@
+[11:57:44] [ServerMain/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, profilesHost=https://api.mojang.com, name=PROD]
+[11:57:45] [ServerMain/INFO]: Loaded 1515 recipes
+[11:57:45] [ServerMain/INFO]: Loaded 1617 advancements
+[11:57:45] [Server thread/INFO]: Starting minecraft server version 26.1.2
+[11:57:45] [Server thread/INFO]: Loading properties
+[11:57:45] [Server thread/INFO]: Default game type: SURVIVAL
+[11:57:45] [Server thread/INFO]: Generating keypair
+[11:57:45] [Server thread/INFO]: Starting Minecraft server on *:25565
+[11:57:45] [Server thread/INFO]: Preparing level "ArchServer"
+[11:57:46] [Server thread/INFO]: Loading 0 persistent chunks...
+[11:57:46] [Server thread/INFO]: Preparing spawn area: 100%
+[11:57:46] [Server thread/INFO]: Time elapsed: 12 ms
+[11:57:46] [Server thread/INFO]: Done (0.309s)! For help, type "help"
+[11:57:46] [Server thread/INFO]: Saving chunks for level 'ServerLevel[ArchServer]'/minecraft:overworld
+[11:57:46] [Server thread/INFO]: Saving chunks for level 'ServerLevel[ArchServer]'/minecraft:the_nether
+[11:57:46] [Server thread/INFO]: Saving chunks for level 'ServerLevel[ArchServer]'/minecraft:the_end
+[11:57:46] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[11:57:46] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[11:57:46] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[11:57:46] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
+[11:58:46] [Server thread/INFO]: Server empty for 60 seconds, pausing
+[11:59:44] [User Authenticator #1/INFO]: UUID of player James_Redwall is 75b78899-fbbf-4f08-82f1-270d71421bc1
+[11:59:45] [Server thread/INFO]: James_Redwall[/10.0.0.252:14287] logged in with entity id 47 at (-355.1109234420714, 86.0, -60.76260334361992)
+[11:59:45] [Server thread/INFO]: James_Redwall joined the game

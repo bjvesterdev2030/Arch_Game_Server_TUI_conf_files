@@ -1,0 +1,92 @@
+{
+    "$schema": "https://lnav.org/schemas/config-v1.schema.json",
+    "ui": {
+        "theme": "mono-cyan",
+        "theme-defs": {
+            "mono-cyan": {
+                "status-bar": {
+                    "style": {
+                        "color": "#0e0e0e",
+                        "background-color": "#00cccc"
+                    },
+                    "alert-style": {
+                        "color": "#0e0e0e",
+                        "background-color": "#00cccc"
+                    },
+                    "warn-style": {
+                        "color": "#0e0e0e",
+                        "background-color": "#00cccc"
+                    }
+                },
+                "log-level-styles": {
+                    "error": {
+                        "color": "#ffffff",
+                        "bold": true
+                    },
+                    "warning": {
+                        "color": "#d0d0d0"
+                    },
+                    "info": {
+                        "color": "#00cccc"
+                    },
+                    "debug": {
+                        "color": "#888888"
+                    },
+                    "trace": {
+                        "color": "#666666"
+                    }
+                },
+                "styles": {
+                    "text": {
+                        "color": "#d0d0d0",
+                        "background-color": "#0e0e0e"
+                    },
+                    "alt-text": {
+                        "color": "#aaaaaa",
+                        "background-color": "#0e0e0e"
+                    },
+                    "header": {
+                        "color": "#00cccc",
+                        "bold": true
+                    },
+                    "h1": {
+                        "color": "#00cccc",
+                        "bold": true
+                    },
+                    "h2": {
+                        "color": "#00cccc"
+                    },
+                    "identifier": {
+                        "color": "#00cccc"
+                    },
+                    "cursor-line": {
+                        "color": "#ffffff",
+                        "background-color": "#0a2a2a"
+                    },
+                    "selected-text": {
+                        "color": "#0e0e0e",
+                        "background-color": "#00cccc"
+                    },
+                    "highlighted-line": {
+                        "background-color": "#0a2a2a"
+                    },
+                    "ok": {
+                        "color": "#00cccc",
+                        "bold": true
+                    },
+                    "error": {
+                        "color": "#ffffff",
+                        "bold": true
+                    },
+                    "hidden": {
+                        "color": "#555555"
+                    },
+                    "hyperlink": {
+                        "color": "#00cccc",
+                        "underline": true
+                    }
+                }
+            }
+        }
+    }
+}

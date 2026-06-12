@@ -1,0 +1,28 @@
+#!/bin/bash
+
+MC_SERVICE="minecraftServer"
+ARMA_SERVICE="arma3server"
+MC_LOG="$HOME/minecraft-server/logs/latest.log"
+ARMA_LOG="$HOME/arma-server/logs/latest.log"
+
+open_log() {
+	if [[ -f "$1" ]]; then
+		exec lnav "$1"
+	else
+		echo "Log file not found: $1"
+		exit 1
+	fi
+}
+
+while true; do
+	if systemctl is-active --quiet "$MC_SERVICE" 2>/dev/null; then
+		open_log "$MC_LOG"
+	elif systemctl is-active --quiet "$ARMA_SERVICE" 2>/dev/null; then
+		open_log "$ARMA_LOG"
+	else
+		clear
+		printf '\033[1;36m no server running \033[0m\n'
+		printf '\033[1;36m polling every 5s... \033[0m\n'
+		sleep 5
+	fi
+done

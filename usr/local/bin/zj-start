@@ -1,0 +1,56 @@
+#!/bin/bash
+# zj-start: print keybind reminder then launch zellij
+
+CYAN='\033[1;36m'
+WHITE='\033[1;37m'
+GREY='\033[0;37m'
+DIM='\033[2;37m'
+RESET='\033[0m'
+
+clear
+
+COLS=$(tput cols | tr -dc '0-9')
+TERM_LINES=$(tput lines | tr -dc '0-9')
+COLS=${COLS:-80}
+TERM_LINES=${TERM_LINES:-24}
+
+BOX_WIDTH=44
+CONTENT_LINES=18
+
+H_PAD=$(( (COLS - BOX_WIDTH) / 2 ))
+V_PAD=$(( (TERM_LINES - CONTENT_LINES) / 2 ))
+
+[[ $H_PAD -lt 0 ]] && H_PAD=0
+[[ $V_PAD -lt 0 ]] && V_PAD=0
+
+P=''
+for ((i=0; i<H_PAD; i++)); do P+=" "; done
+
+{
+
+	for ((i=0; i<V_PAD; i++)); do printf '\n'; done;
+	
+	printf "\n"
+	printf "${P}${CYAN}  ╭──────────────────────────────────────────╮${RESET}\n"
+	printf "${P}${CYAN}  │${WHITE}              zellij keybinds             ${CYAN}│${RESET}\n"
+	printf "${P}${CYAN}  ├─────────────────────────┬────────────────┤${RESET}\n"
+	printf "${P}${CYAN}  │${WHITE}  navigation             ${CYAN}│${RESET}                ${CYAN}│${RESET}\n"
+	printf "${P}${CYAN}  │${GREY}  alt+1                  ${CYAN}│${GREY}  work tab      ${CYAN}│${RESET}\n"
+	printf "${P}${CYAN}  │${GREY}  alt+2                  ${CYAN}│${GREY}  monitor tab   ${CYAN}│${RESET}\n"
+	printf "${P}${CYAN}  │${GREY}  alt+j / alt+k          ${CYAN}│${GREY}  focus down/up ${CYAN}│${RESET}\n"
+	printf "${P}${CYAN}  ├─────────────────────────┼────────────────┤${RESET}\n"
+	printf "${P}${CYAN}  │${WHITE}  panes                  ${CYAN}│${RESET}                ${CYAN}│${RESET}\n"
+	printf "${P}${CYAN}  │${GREY}  alt+f                  ${CYAN}│${GREY}  fullscreen    ${CYAN}│${RESET}\n"
+	printf "${P}${CYAN}  │${GREY}  alt+x                  ${CYAN}│${GREY}  close pane    ${CYAN}│${RESET}\n"
+	printf "${P}${CYAN}  │${GREY}  alt+n                  ${CYAN}│${GREY}  new tab       ${CYAN}│${RESET}\n"
+	printf "${P}${CYAN}  ├─────────────────────────┼────────────────┤${RESET}\n"
+	printf "${P}${CYAN}  │${WHITE}  session                ${CYAN}│${RESET}                ${CYAN}│${RESET}\n"
+	printf "${P}${CYAN}  │${GREY}  ctrl+q                 ${CYAN}│${GREY}  quit          ${CYAN}│${RESET}\n"
+	printf "${P}${CYAN}  ╰─────────────────────────┴────────────────╯${RESET}\n"
+	printf "${P}\n"
+	printf "${P}${DIM}  press any key to launch...${RESET}\n\n"
+	
+	read -n 1 -s -t 30
+} #2>/dev/null
+
+exec zellij --layout main

@@ -1,0 +1,73 @@
+# mono-cyan — matches the white/grey/cyan workspace theme
+
+# Background (empty uses terminal background)
+theme[main_bg]="#0e0e0e"
+
+# Main text
+theme[main_fg]="#d0d0d0"
+
+# Box title color
+theme[title]="#00cccc"
+
+# Highlight and selection
+theme[hi_bg]="#0a2a2a"
+theme[selected_bg]="#0a2a2a"
+theme[selected_fg]="#ffffff"
+
+# Inactive/dimmed text
+theme[inactive_fg]="#555555"
+
+# Text rendered on top of graphs (percentages etc)
+theme[graph_text]="#d0d0d0"
+
+# Process box misc elements (mini graphs etc)
+theme[proc_misc]="#00cccc"
+
+# Box outlines — all cyan
+theme[cpu_box]="#00cccc"
+theme[mem_box]="#00cccc"
+theme[net_box]="#00cccc"
+theme[proc_box]="#00cccc"
+
+# Divider lines between sections
+theme[div_line]="#2a2a2a"
+
+# CPU graph gradient (dark → cyan)
+theme[cpu_start]="#003333"
+theme[cpu_mid]="#006666"
+theme[cpu_end]="#00cccc"
+
+# Temperature gradient (grey → cyan)
+theme[temp_start]="#555555"
+theme[temp_mid]="#888888"
+theme[temp_end]="#00cccc"
+
+# Memory free gradient
+theme[free_start]="#004444"
+theme[free_mid]="#007777"
+theme[free_end]="#00aaaa"
+
+# Memory used gradient (grey scale — distinct from free)
+theme[used_start]="#2a2a2a"
+theme[used_mid]="#555555"
+theme[used_end]="#888888"
+
+# Memory cached gradient
+theme[cached_start]="#002a2a"
+theme[cached_mid]="#004444"
+theme[cached_end]="#006666"
+
+# Network upload gradient
+theme[upload_start]="#003333"
+theme[upload_mid]="#006666"
+theme[upload_end]="#00cccc"
+
+# Network download gradient (slightly dimmer than upload)
+theme[download_start]="#002222"
+theme[download_mid]="#004a4a"
+theme[download_end]="#008888"
+
+# Process list gradient
+theme[process_start]="#003333"
+theme[process_mid]="#006666"
+theme[process_end]="#00cccc"

@@ -1,0 +1,112 @@
+[manager]
+cwd = { fg = "#00cccc" }
+
+# Hovered item
+hovered         = { fg = "#0e0e0e", bg = "#00cccc" }
+preview_hovered = { underline = true }
+
+# Find
+find_keyword  = { fg = "#00cccc", bold = true }
+find_position = { fg = "#0e0e0e", bg = "#00cccc" }
+
+# Markers
+marker_selected = { fg = "#00cccc", bg = "#00cccc" }
+marker_copied   = { fg = "#888888", bg = "#888888" }
+marker_cut      = { fg = "#ffffff", bg = "#ffffff" }
+
+# Tabs
+tab_active   = { fg = "#0e0e0e", bg = "#00cccc" }
+tab_inactive = { fg = "#888888", bg = "#1a1a1a" }
+tab_width    = 1
+
+# Count badges
+count_copied = { fg = "#0e0e0e", bg = "#888888" }
+count_cut    = { fg = "#0e0e0e", bg = "#ffffff" }
+
+# Borders
+border_symbol = "│"
+border_style  = { fg = "#00cccc" }
+
+[status]
+separator_open  = ""
+separator_close = ""
+separator_style = { fg = "#1a1a1a", bg = "#1a1a1a" }
+
+# Mode indicators
+mode_normal = { fg = "#0e0e0e", bg = "#00cccc", bold = true }
+mode_select = { fg = "#0e0e0e", bg = "#888888", bold = true }
+mode_unset  = { fg = "#0e0e0e", bg = "#555555", bold = true }
+
+# Progress
+progress_label  = { fg = "#ffffff", bold = true }
+progress_normal = { fg = "#00cccc", bg = "#1a1a1a" }
+progress_error  = { fg = "#ffffff", bg = "#1a1a1a" }
+
+# Permissions
+perm_type  = { fg = "#00cccc" }
+perm_read  = { fg = "#d0d0d0" }
+perm_write = { fg = "#888888" }
+perm_exec  = { fg = "#00cccc", bold = true }
+perm_sep   = { fg = "#333333" }
+
+[input]
+border   = { fg = "#00cccc" }
+title    = { fg = "#00cccc" }
+value    = { fg = "#d0d0d0" }
+selected = { reversed = true }
+
+[select]
+border   = { fg = "#00cccc" }
+active   = { fg = "#00cccc", bold = true }
+inactive = { fg = "#888888" }
+
+[tasks]
+border  = { fg = "#00cccc" }
+title   = { fg = "#00cccc" }
+hovered = { underline = true }
+
+[which]
+mask            = { bg = "#0e0e0e" }
+cand            = { fg = "#00cccc" }
+rest            = { fg = "#555555" }
+desc            = { fg = "#d0d0d0" }
+separator       = "  "
+separator_style = { fg = "#333333" }
+
+[notify]
+title_info  = { fg = "#00cccc" }
+title_warn  = { fg = "#d0d0d0" }
+title_error = { fg = "#ffffff", bold = true }
+
+[help]
+on      = { fg = "#00cccc" }
+exec    = { fg = "#d0d0d0" }
+desc    = { fg = "#888888" }
+hovered = { bg = "#0a2a2a", bold = true }
+footer  = { fg = "#0e0e0e", bg = "#00cccc" }
+
+[filetype]
+rules = [
+  # Directories — cyan and bold
+  { mime = "inode/directory", fg = "#00cccc", bold = true },
+
+  # Executables
+  { name = "*.sh",   fg = "#00cccc" },
+  { name = "*.bash", fg = "#00cccc" },
+  { name = "*.py",   fg = "#00cccc" },
+
+  # Archives — dimmed
+  { mime = "application/zip",            fg = "#666666" },
+  { mime = "application/x-tar",          fg = "#666666" },
+  { mime = "application/x-bzip2",        fg = "#666666" },
+  { mime = "application/x-7z-compressed",fg = "#666666" },
+  { mime = "application/gzip",           fg = "#666666" },
+
+  # Media — light grey
+  { mime = "image/*", fg = "#aaaaaa" },
+  { mime = "video/*", fg = "#aaaaaa" },
+  { mime = "audio/*", fg = "#aaaaaa" },
+
+  # Text and config — default
+  { mime = "text/*", fg = "#d0d0d0" },
+]

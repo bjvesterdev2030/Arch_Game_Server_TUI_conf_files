@@ -1,0 +1,2 @@
+#!/bin/bash
+exec sway > $HOME/.config/sway/sway.log 2>&1

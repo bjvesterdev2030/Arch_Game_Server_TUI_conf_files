@@ -1,0 +1,33 @@
+#!/bin/bash
+# zj-start: print keybind reminder then launch zellij
+
+CYAN='\033[1;36m'
+WHITE='\033[1;37m'
+GREY='\033[0;37m'
+DIM='\033[2;37m'
+RESET='\033[0m'
+
+clear
+
+printf "\n"
+printf "${CYAN}  ╭─────────────────────────────────────────╮${RESET}\n"
+printf "${CYAN}  │${WHITE}              zellij keybinds             ${CYAN}│${RESET}\n"
+printf "${CYAN}  ├────────────────────────┬────────────────╢${RESET}\n"
+printf "${CYAN}  │${WHITE}  navigation             ${CYAN}│${RESET}               ${CYAN}│${RESET}\n"
+printf "${CYAN}  │${GREY}  alt+1                  ${CYAN}│${DIM}  work tab      ${CYAN}│${RESET}\n"
+printf "${CYAN}  │${GREY}  alt+2                  ${CYAN}│${DIM}  monitor tab   ${CYAN}│${RESET}\n"
+printf "${CYAN}  │${GREY}  alt+j / alt+k          ${CYAN}│${DIM}  focus down/up ${CYAN}│${RESET}\n"
+printf "${CYAN}  ├────────────────────────┼────────────────╢${RESET}\n"
+printf "${CYAN}  │${WHITE}  panes                  ${CYAN}│${RESET}               ${CYAN}│${RESET}\n"
+printf "${CYAN}  │${GREY}  alt+f                  ${CYAN}│${DIM}  fullscreen    ${CYAN}│${RESET}\n"
+printf "${CYAN}  │${GREY}  alt+x                  ${CYAN}│${DIM}  close pane    ${CYAN}│${RESET}\n"
+printf "${CYAN}  │${GREY}  alt+n                  ${CYAN}│${DIM}  new tab       ${CYAN}│${RESET}\n"
+printf "${CYAN}  ├────────────────────────┼────────────────╢${RESET}\n"
+printf "${CYAN}  │${WHITE}  session                ${CYAN}│${RESET}               ${CYAN}│${RESET}\n"
+printf "${CYAN}  │${GREY}  ctrl+q                 ${CYAN}│${DIM}  quit          ${CYAN}│${RESET}\n"
+printf "${CYAN}  ╰────────────────────────┴────────────────╯${RESET}\n"
+printf "\n"
+printf "${DIM}  press any key to launch...${RESET}\n\n"
+
+read -n 1 -s
+exec zellij --layout main
